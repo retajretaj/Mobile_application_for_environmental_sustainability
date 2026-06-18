@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+
+        <!-- 1 -->
+
+        <TextView
+            android:id="@+id/question1_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1/10\n.What is the primary goal of environmental sustainability?"
+            android:textSize="18sp"
+            android:layout_marginTop="70dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/question1_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/question1_text">
+
+            <RadioButton
+                android:id="@+id/correct_answer1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="To conserve natural resources for future generations"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:layout_marginTop="30dp"
+                android:padding="16dp" />
+            <RadioButton
+                android:id="@+id/wrong_answer1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="To increase industrial production"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+        </RadioGroup>
+
+        <!-- 2 -->
+        <TextView
+            android:id="@+id/question2_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2/10\n.Which of the following is a renewable energy source?"
+            android:textSize="18sp"
+            android:layout_below="@id/question1_group"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/question2_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/question2_text">
+
+            <RadioButton
+                android:id="@+id/correct_answer2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Solar power"
+                android:layout_marginTop="30dp"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+
+            <RadioButton
+                android:id="@+id/wrong_answer2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Natural gas"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+        </RadioGroup>
+
+        <!-- 3 -->
+        <TextView
+            android:id="@+id/question3_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3/10\n.What is the main cause of deforestation?"
+            android:textSize="18sp"
+            android:layout_below="@id/question2_group"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/question3_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/question3_text">
+
+            <RadioButton
+                android:id="@+id/correct_answer3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Logging and agriculture "
+                android:textSize="16sp"
+                android:layout_marginTop="30dp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+
+            <RadioButton
+                android:id="@+id/wrong_answer3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Overpopulation"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+        </RadioGroup>
+
+        <!-- 4 -->
+        <TextView
+            android:id="@+id/question4_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4/10\n.How can individuals reduce their carbon footprint?"
+            android:textSize="18sp"
+            android:layout_below="@id/question3_group"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/question4_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/question4_text">
+
+            <RadioButton
+                android:id="@+id/correct_answer4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="By driving less and using public transport"
+                android:textSize="16sp"
+                android:layout_marginTop="30dp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+
+            <RadioButton
+                android:id="@+id/wrong_answer4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="By consuming more meat"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+        </RadioGroup>
+
+        <!-- 5 -->
+        <TextView
+            android:id="@+id/question5_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="5/10\n.What is an example of sustainable agriculture?"
+            android:textSize="18sp"
+            android:layout_below="@id/question4_group"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/question5_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/question5_text">
+
+            <RadioButton
+                android:id="@+id/correct_answer5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Crop rotation and organic farming"
+                android:textSize="16sp"
+                android:layout_marginTop="30dp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+
+            <RadioButton
+                android:id="@+id/wrong_answer5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Monocropping"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+        </RadioGroup>
+
+        <!-- 6 -->
+        <TextView
+            android:id="@+id/question6_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6/10\n.What does the term -carbon neutral- mean?"
+            android:textSize="18sp"
+            android:layout_below="@id/question5_group"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/question6_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/question6_text">
+
+            <RadioButton
+                android:id="@+id/correct_answer6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A state where carbon emissions are balanced by an equal amount of carbon removed "
+                android:textSize="16sp"
+                android:layout_marginTop="30dp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+
+            <RadioButton
+                android:id="@+id/wrong_answer6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="A state of high carbon emissions"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+        </RadioGroup>
+
+        <!-- 7 -->
+        <TextView
+            android:id="@+id/question7_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="7/10\n.Which of the following practices contributes to waste reduction?"
+            android:textSize="18sp"
+            android:layout_below="@id/question6_group"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/question7_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/question7_text">
+
+            <RadioButton
+                android:id="@+id/correct_answer7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Recycling"
+                android:textSize="16sp"
+                android:layout_marginTop="30dp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+
+            <RadioButton
+                android:id="@+id/wrong_answer7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Burning waste"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+        </RadioGroup>
+
+        <!-- 8 -->
+        <TextView
+            android:id="@+id/question8_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="8/10\n.Which of the following is a major contributor to ocean pollution?"
+            android:textSize="18sp"
+            android:layout_below="@id/question7_group"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/question8_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/question8_text">
+
+            <RadioButton
+                android:id="@+id/correct_answer8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Oil spills"
+                android:layout_marginTop="30dp"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+
+            <RadioButton
+                android:id="@+id/wrong_answer8"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sustainable fishing"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+        </RadioGroup>
+
+        <!-- 9 -->
+        <TextView
+            android:id="@+id/question9_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="9/10\n.Why is biodiversity important for the environment?"
+            android:textSize="18sp"
+            android:layout_below="@id/question8_group"
+            android:layout_marginTop="100dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/question9_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/question9_text">
+
+            <RadioButton
+                android:id="@+id/correct_answer9"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="It helps maintain ecosystem balance"
+                android:textSize="16sp"
+                android:layout_marginTop="30dp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+
+            <RadioButton
+                android:id="@+id/wrong_answer9"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="It enhances food production"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+        </RadioGroup>
+
+        <!-- 10 -->
+        <TextView
+            android:id="@+id/question10_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="10/10\n.What is the purpose of the Paris Agreement?"
+            android:textSize="18sp"
+            android:layout_below="@id/question9_group"
+            android:layout_marginTop="70dp"
+            android:layout_marginBottom="8dp"/>
+
+        <RadioGroup
+            android:id="@+id/question10_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/question10_text">
+
+            <RadioButton
+                android:id="@+id/correct_answer10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="To reduce global carbon emissions and limit climate change"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:layout_marginTop="30dp"
+                android:padding="16dp" />
+
+            <RadioButton
+                android:id="@+id/wrong_answer10"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="To increase agricultural output worldwide"
+                android:textSize="16sp"
+                android:textColor="#59A4B2"
+                android:padding="16dp" />
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/submit_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Send answers"
+            android:backgroundTint="#59A4B2"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/rounded_button"
+            android:layout_below="@id/question10_group"
+            android:layout_marginTop="70dp"/>
+
+    </RelativeLayout>
+</ScrollView>

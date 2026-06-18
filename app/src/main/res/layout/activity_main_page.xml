@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@id/bottomLayout"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- الشعار مع وصف لإمكانية الوصول -->
+            <ImageView
+                android:id="@+id/logo"
+                android:layout_width="88dp"
+                android:layout_height="77dp"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="2dp"
+                android:src="@drawable/logoo"
+                android:contentDescription="شعار التطبيق"
+                android:importantForAccessibility="yes" />
+
+            <!-- النص الترحيبي مع إمكانية الوصول -->
+            <TextView
+                android:id="@+id/welcome_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="56dp"
+                android:text="Welcome to Environmental Sustainability. The application aims to raise awareness of environmental sustainability and its importance and to test the extent of your knowledge of it. All you have to do is follow the following rules:"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:contentDescription="مرحبا بك في تطبيق الاستدامة البيئية، اقرأ القواعد التالية."
+                android:importantForAccessibility="yes" />
+
+            <!-- العنوان الخاص بالقواعد -->
+            <TextView
+                android:id="@+id/description"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="40dp"
+                android:text="Rules:"
+                android:textColor="#000000"
+                android:textSize="18sp"
+                android:contentDescription="قواعد التطبيق"
+                android:importantForAccessibility="yes" />
+
+            <!-- النص الخاص بالقواعد مع إمكانية الوصول -->
+            <TextView
+                android:id="@+id/dots"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:lineSpacingExtra="10dp"
+                android:text=".Answer all questions and do not leave any question unanswered\n.Focus on the questions and answer them according to your knowledge\n.You need to get 6 points out of 10 at least to pass"
+                android:textColor="#59A4B2"
+                android:textSize="18sp"
+                android:contentDescription="الإجابة على جميع الأسئلة وعدم ترك أي سؤال بدون إجابة"
+                android:importantForAccessibility="yes" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <RelativeLayout
+        android:id="@+id/bottomLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:padding="10dp"
+        android:background="#FFFFFF">
+
+        <Button
+            android:id="@+id/doneButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Done"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:layout_centerHorizontal="true"
+            android:padding="10dp"
+            android:background="@drawable/rounded_button"
+            android:contentDescription="إكمال والتوجه إلى الصفحة التالية"
+            android:importantForAccessibility="yes"
+            android:focusable="true" />
+
+    </RelativeLayout>
+
+</RelativeLayout>
